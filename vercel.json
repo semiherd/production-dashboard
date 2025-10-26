@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "package.json", "use": "@vercel/next" }
+  ],
+  "env": {
+    "NEXT_PUBLIC_API_BASE_URL": ""
+  },
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "/api/:path*"
+    }
+  ],
+  "proxies": [
+    {
+      "source": "/flask/:path*",
+      "destination": "https://smartline-backend.fly.dev/:path*"
+    }
+  ]
+}

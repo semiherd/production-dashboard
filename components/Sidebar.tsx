@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useStore } from "@/store/useStore";
+import { ModeBadge } from './ModeBadge';
 
 const reports = [
   { slug: "daily-production", name: "Daily Production" },
@@ -21,6 +22,7 @@ export default function Sidebar() {
   return (
     <aside className="sidebar">
       <h1>SmartLine</h1>
+      <ModeBadge />
       <div className="nav">
         <Link href="/" aria-current={isActive("/") ? "page" : undefined}>Home</Link>
         <details open>
