@@ -10,9 +10,7 @@
     {
       "source": "/api/:path*",
       "destination": "/api/:path*"
-    }
-  ],
-  "proxies": [
+    },
     {
       "source": "/flask/:path*",
       "destination": "https://smartline-backend.fly.dev/:path*"
